@@ -1,0 +1,14 @@
+﻿  Geri y├╝klenecek projeler belirleniyor...
+  C:\Users\bakyi\OneDrive\Masa├╝st├╝\TournamentAPI\TournamentAPI\TournamentAPI.csproj geri y├╝klendi (727 ms i├ğinde).
+C:\Users\bakyi\OneDrive\Masa├╝st├╝\TournamentAPI\TournamentAPI\Program.cs(9,7): warning CS0105: 'HotChocolate.AspNetCore' i├ğin using y├Ânergesi bu ad alan─▒nda daha ├Ânce g├Âr├╝nd├╝ [C:\Users\bakyi\OneDrive\Masa├╝st├╝\TournamentAPI\TournamentAPI\TournamentAPI.csproj]
+  TournamentAPI -> C:\Users\bakyi\OneDrive\Masa├╝st├╝\TournamentAPI\TournamentAPI\bin\Debug\net8.0\TournamentAPI.dll
+
+Olu┼şturma ba┼şar─▒l─▒ oldu.
+
+C:\Users\bakyi\OneDrive\Masa├╝st├╝\TournamentAPI\TournamentAPI\Program.cs(9,7): warning CS0105: 'HotChocolate.AspNetCore' i├ğin using y├Ânergesi bu ad alan─▒nda daha ├Ânce g├Âr├╝nd├╝ [C:\Users\bakyi\OneDrive\Masa├╝st├╝\TournamentAPI\TournamentAPI\TournamentAPI.csproj]
+    1 Uyar─▒
+    0 Hata
+
+Ge├ğen S├╝re 00:00:03.88
+
+─░┼ş y├╝k├╝ g├╝ncelle┼ştirmeleri var. Daha fazla bilgi i├ğin `dotnet workload list` ├ğal─▒┼şt─▒r─▒n.

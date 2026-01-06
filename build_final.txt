@@ -1,0 +1,15 @@
+﻿  Geri y├╝klenecek projeler belirleniyor...
+  Geri y├╝kleme i├ğin t├╝m projeler g├╝ncel.
+C:\Users\bakyi\OneDrive\Masa├╝st├╝\TournamentAPI\TournamentAPI\Program.cs(9,7): warning CS0105: 'HotChocolate.AspNetCore' i├ğin using y├Ânergesi bu ad alan─▒nda daha ├Ânce g├Âr├╝nd├╝ [C:\Users\bakyi\OneDrive\Masa├╝st├╝\TournamentAPI\TournamentAPI\TournamentAPI.csproj]
+C:\Users\bakyi\OneDrive\Masa├╝st├╝\TournamentAPI\TournamentAPI\Program.cs(50,6): error CS1061: 'IRequestExecutorBuilder' bir 'RegisterDbContext' tan─▒m─▒ i├ğermiyor ve 'IRequestExecutorBuilder' t├╝r├╝nde bir ilk ba─ş─▒ms─▒z de─şi┼şken kabul eden hi├ğbir eri┼şilebilir 'RegisterDbContext' geni┼şletme y├Ântemi bulunamad─▒ (bir kullanma y├Ânergeniz veya derleme ba┼şvurunuz eksik olabilir mi?) [C:\Users\bakyi\OneDrive\Masa├╝st├╝\TournamentAPI\TournamentAPI\TournamentAPI.csproj]
+
+Olu┼şturma BA┼ŞARISIZ OLDU.
+
+C:\Users\bakyi\OneDrive\Masa├╝st├╝\TournamentAPI\TournamentAPI\Program.cs(9,7): warning CS0105: 'HotChocolate.AspNetCore' i├ğin using y├Ânergesi bu ad alan─▒nda daha ├Ânce g├Âr├╝nd├╝ [C:\Users\bakyi\OneDrive\Masa├╝st├╝\TournamentAPI\TournamentAPI\TournamentAPI.csproj]
+C:\Users\bakyi\OneDrive\Masa├╝st├╝\TournamentAPI\TournamentAPI\Program.cs(50,6): error CS1061: 'IRequestExecutorBuilder' bir 'RegisterDbContext' tan─▒m─▒ i├ğermiyor ve 'IRequestExecutorBuilder' t├╝r├╝nde bir ilk ba─ş─▒ms─▒z de─şi┼şken kabul eden hi├ğbir eri┼şilebilir 'RegisterDbContext' geni┼şletme y├Ântemi bulunamad─▒ (bir kullanma y├Ânergeniz veya derleme ba┼şvurunuz eksik olabilir mi?) [C:\Users\bakyi\OneDrive\Masa├╝st├╝\TournamentAPI\TournamentAPI\TournamentAPI.csproj]
+    1 Uyar─▒
+    1 Hata
+
+Ge├ğen S├╝re 00:00:03.68
+
+─░┼ş y├╝k├╝ g├╝ncelle┼ştirmeleri var. Daha fazla bilgi i├ğin `dotnet workload list` ├ğal─▒┼şt─▒r─▒n.

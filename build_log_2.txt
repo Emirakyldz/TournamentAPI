@@ -1,0 +1,13 @@
+﻿  Geri y├╝klenecek projeler belirleniyor...
+  Geri y├╝kleme i├ğin t├╝m projeler g├╝ncel.
+C:\Users\bakyi\OneDrive\Masa├╝st├╝\TournamentAPI\TournamentAPI\Program.cs(39,1): error CS1929: 'IRequestExecutorBuilder' bir 'AddAuthorization' tan─▒m─▒ i├ğermiyor ve en iyi geni┼şletme y├Ântemi yeniden y├╝klemesi olan 'PolicyServiceCollectionExtensions.AddAuthorization(IServiceCollection)', 'Microsoft.Extensions.DependencyInjection.IServiceCollection' t├╝r├╝n├╝n bir al─▒c─▒s─▒n─▒ gerektiriyor [C:\Users\bakyi\OneDrive\Masa├╝st├╝\TournamentAPI\TournamentAPI\TournamentAPI.csproj]
+
+Olu┼şturma BA┼ŞARISIZ OLDU.
+
+C:\Users\bakyi\OneDrive\Masa├╝st├╝\TournamentAPI\TournamentAPI\Program.cs(39,1): error CS1929: 'IRequestExecutorBuilder' bir 'AddAuthorization' tan─▒m─▒ i├ğermiyor ve en iyi geni┼şletme y├Ântemi yeniden y├╝klemesi olan 'PolicyServiceCollectionExtensions.AddAuthorization(IServiceCollection)', 'Microsoft.Extensions.DependencyInjection.IServiceCollection' t├╝r├╝n├╝n bir al─▒c─▒s─▒n─▒ gerektiriyor [C:\Users\bakyi\OneDrive\Masa├╝st├╝\TournamentAPI\TournamentAPI\TournamentAPI.csproj]
+    0 Uyar─▒
+    1 Hata
+
+Ge├ğen S├╝re 00:00:01.30
+
+─░┼ş y├╝k├╝ g├╝ncelle┼ştirmeleri var. Daha fazla bilgi i├ğin `dotnet workload list` ├ğal─▒┼şt─▒r─▒n.

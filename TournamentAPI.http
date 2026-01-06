@@ -1,0 +1,138 @@
+@host = http://localhost:5145
+
+### 1. Register a new User
+POST {{host}}/graphql
+Content-Type: application/json
+X-REQUEST-TYPE: GraphQL
+
+mutation {
+  register(
+    firstName: "Pedro"
+    lastName: "Pascal"
+    email: "pedro@test.com"
+    password: "password123"
+  ) {
+    id
+    email
+  }
+}
+
+### 2. Login
+# @name login
+POST {{host}}/graphql
+Content-Type: application/json
+X-REQUEST-TYPE: GraphQL
+
+mutation {
+  login(email: "pedro@test.com", password: "password123") {
+    token
+    user {
+      id
+      email
+    }
+  }
+}
+
+### Capture Token
+@authToken = {{login.response.body.data.login.token}}
+
+### 3. Create Tournament (Requires Auth)
+POST {{host}}/graphql
+Content-Type: application/json
+Authorization: Bearer {{authToken}}
+X-REQUEST-TYPE: GraphQL
+
+mutation {
+  createTournament(name: "Champions Cup", startDate: "2024-06-01") {
+    id
+    name
+    status
+  }
+}
+
+### 4. Get Tournaments
+POST {{host}}/graphql
+Content-Type: application/json
+X-REQUEST-TYPE: GraphQL
+
+query {
+  tournaments {
+    id
+    name
+    status
+    participants {
+      email
+    }
+  }
+}
+
+### 5. Join Tournament (Requires Auth)
+POST {{host}}/graphql
+Content-Type: application/json
+Authorization: Bearer {{authToken}}
+X-REQUEST-TYPE: GraphQL
+
+mutation {
+  joinTournament(tournamentId: 1) {
+    id
+    participants {
+      id
+      email
+    }
+  }
+}
+
+### 6. Start Tournament (Requires Auth)
+POST {{host}}/graphql
+Content-Type: application/json
+Authorization: Bearer {{authToken}}
+X-REQUEST-TYPE: GraphQL
+
+mutation {
+  startTournament(tournamentId: 1) {
+    id
+    status
+    bracket {
+      id
+      matches {
+        id
+        player1 { email }
+        player2 { email }
+      }
+    }
+  }
+}
+
+### 7. Play Match (Set Winner)
+POST {{host}}/graphql
+Content-Type: application/json
+Authorization: Bearer {{authToken}}
+X-REQUEST-TYPE: GraphQL
+
+mutation {
+  playMatch(matchId: 1, winnerId: 1) {
+    id
+    winner {
+      email
+    }
+  }
+}
+
+### 8. Finish Tournament (Requires Auth)
+POST {{host}}/graphql
+Content-Type: application/json
+Authorization: Bearer {{authToken}}
+X-REQUEST-TYPE: GraphQL
+
+mutation {
+  finishTournament(tournamentId: 1) {
+    id
+    status
+    winner {
+      id
+      email
+      firstName
+      lastName
+    }
+  }
+}
